@@ -1,0 +1,24 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # ✅ Redirect paksa HTTP ke HTTPS
+    RewriteCond %{HTTPS} !=on
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # ✅ Mengaktifkan XSS Protection header
+    <IfModule mod_headers.c>
+        Header set X-XSS-Protection "1; mode=block"
+    </IfModule>
+
+    # ❌ Optional: Batas direktori PHP (komentar dulu, sesuaikan jika perlu)
+    # php_value open_basedir "home/sismabisnis.sisma.sch.id/public_html"
+
+    # ✅ Blokir akses ke folder/file sensitif
+    RewriteRule ^(application|system|\.env|\.htaccess) - [F,L]
+
+    # ✅ Redirect semua permintaan ke index.php jika file/folder tidak ada
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php/$1 [L]
+</IfModule>

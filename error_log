@@ -1,0 +1,106 @@
+[29-Aug-2017 10:02:58 UTC] PHP Fatal error:  Call to a member function ceks() on null in /home/solusist/public_html/adsm/application/controllers/Maincontrol.php on line 11
+[29-Aug-2017 10:33:43 UTC] PHP Fatal error:  Class 'crud' not found in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 8
+[29-Aug-2017 10:34:11 UTC] PHP Fatal error:  Class 'crud' not found in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 8
+[29-Aug-2017 10:34:50 UTC] PHP Fatal error:  Class 'Crud' not found in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 8
+[29-Aug-2017 10:36:21 UTC] PHP Fatal error:  require(): Failed opening required '../Crud.php' (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 3
+[29-Aug-2017 10:36:33 UTC] PHP Fatal error:  require(): Failed opening required 'Crud.php' (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 3
+[29-Aug-2017 10:36:48 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 10:38:00 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 10:38:01 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 10:38:02 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 10:38:23 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 10:38:24 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 10:38:24 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 11:00:44 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 11:01:46 UTC] PHP Fatal error:  Call to a member function oke() on null in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 11
+[29-Aug-2017 11:20:59 UTC] PHP Fatal error:  Cannot re-assign $this in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 8
+[29-Aug-2017 11:21:07 UTC] PHP Parse error:  syntax error, unexpected '$button' (T_VARIABLE), expecting function (T_FUNCTION) in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 58
+[29-Aug-2017 11:21:31 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 11:21:43 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 11:21:44 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 11:24:45 UTC] PHP Fatal error:  Cannot access parent:: when current class scope has no parent in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 7
+[29-Aug-2017 11:25:18 UTC] PHP Fatal error:  Cannot instantiate abstract class Crud in /home/solusist/public_html/adsm/system/core/Loader.php on line 1281
+[29-Aug-2017 11:25:56 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 11:26:18 UTC] PHP Fatal error:  Call to a member function model() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 9
+[29-Aug-2017 11:26:47 UTC] PHP Fatal error:  Call to a member function model() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 9
+[29-Aug-2017 11:27:00 UTC] PHP Fatal error:  Call to a member function model() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 9
+[29-Aug-2017 11:27:00 UTC] PHP Fatal error:  Call to a member function model() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 9
+[29-Aug-2017 11:27:22 UTC] PHP Fatal error:  Call to undefined method Crud::create() in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 13
+[29-Aug-2017 11:35:24 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/solusist/public_html/adsm/application/libraries/nusoap/nusoapEXT' (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 7
+[29-Aug-2017 11:37:52 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 11:38:25 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 11:38:26 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 11:38:40 UTC] PHP Fatal error:  Cannot access parent:: when current class scope has no parent in /home/solusist/public_html/adsm/application/controllers/Crud.php on line 5
+[29-Aug-2017 11:40:03 UTC] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[29-Aug-2017 14:25:59 UTC] PHP Fatal error:  Call to a member function sess_destroy() on null in /home/solusist/public_html/adsm/application/libraries/Sesi.php on line 81
+[29-Aug-2017 15:08:11 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 202
+[29-Aug-2017 15:08:45 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 202
+[29-Aug-2017 15:08:49 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 202
+[29-Aug-2017 15:08:58 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 202
+[29-Aug-2017 15:10:31 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 202
+[29-Aug-2017 15:10:33 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 202
+[29-Aug-2017 15:10:33 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 202
+[29-Aug-2017 15:10:34 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 202
+[29-Aug-2017 15:11:18 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 203
+[29-Aug-2017 15:11:42 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 203
+[29-Aug-2017 15:11:45 UTC] PHP Fatal error:  Call to a member function set_heading() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 203
+[29-Aug-2017 15:12:09 UTC] PHP Fatal error:  Call to undefined method CI_Loader::add_row() in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 238
+[29-Aug-2017 15:13:14 UTC] PHP Fatal error:  Call to undefined method CI_Loader::set_template() in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 241
+[30-Aug-2017 06:05:17 UTC] PHP Fatal error:  Call to a member function query() on null in /home/solusist/public_html/adsm/application/controllers/siswa/Pengumuman.php on line 17
+[30-Aug-2017 06:13:49 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:13:51 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:13:52 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:13:53 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:13:59 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:15 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:19 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:20 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:21 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:21 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:21 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:21 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:21 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:22 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:22 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:22 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:22 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:23 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:23 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:14:32 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 06:15:13 UTC] PHP Fatal error:  Cannot use object of type stdClass as array in /home/solusist/public_html/adsm/application/views/siswa/pengumuman.php on line 11
+[30-Aug-2017 07:41:08 UTC] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 14
+[30-Aug-2017 07:41:49 UTC] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 14
+[30-Aug-2017 07:41:50 UTC] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 14
+[31-Aug-2017 00:35:34 UTC] PHP Fatal error:  Cannot redeclare class Crud in /home/solusist/public_html/adsm/application/libraries/Ipost.php on line 4
+[31-Aug-2017 01:22:51 UTC] PHP Fatal error:  Call to a member function query() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 66
+[31-Aug-2017 01:23:50 UTC] PHP Fatal error:  Call to a member function query() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 66
+[31-Aug-2017 03:35:44 UTC] PHP Fatal error:  Cannot redeclare M_Jabatan::search() in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 32
+[31-Aug-2017 03:35:44 UTC] PHP Fatal error:  Cannot redeclare M_Jabatan::search() in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 32
+[31-Aug-2017 03:37:36 UTC] PHP Fatal error:  Cannot redeclare M_Jabatan::search() in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 32
+[31-Aug-2017 03:37:38 UTC] PHP Fatal error:  Cannot redeclare M_Jabatan::search() in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 32
+[31-Aug-2017 03:37:39 UTC] PHP Fatal error:  Cannot redeclare M_Jabatan::search() in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 32
+[31-Aug-2017 03:38:07 UTC] PHP Fatal error:  Call to a member function segment() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 202
+[31-Aug-2017 03:47:19 UTC] PHP Fatal error:  Call to a member function add_row() on null in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 98
+[02-Sep-2017 14:40:27 UTC] PHP Fatal error:  Cannot redeclare M_Jabatan::delete() in /home/solusist/public_html/adsm/application/controllers/admin/M_jabatan.php on line 73
+[03-Sep-2017 23:27:17 UTC] PHP Fatal error:  Call to protected method Ipost::column() from context 'M_pembinaan' in /home/solusist/public_html/adsm/application/controllers/admin/M_pembinaan.php on line 61
+[11-Sep-2017 00:04:40 UTC] PHP Fatal error:  Cannot access empty property in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 263
+[11-Sep-2017 00:04:49 UTC] PHP Fatal error:  Cannot access empty property in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 263
+[11-Sep-2017 00:11:06 UTC] PHP Fatal error:  Cannot access empty property in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 263
+[11-Sep-2017 00:11:21 UTC] PHP Fatal error:  Cannot access empty property in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 263
+[14-Sep-2017 06:44:07 Asia/Jakarta] PHP Fatal error:  [] operator not supported for strings in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 38
+[14-Sep-2017 06:44:37 Asia/Jakarta] PHP Fatal error:  [] operator not supported for strings in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 38
+[14-Sep-2017 06:44:39 Asia/Jakarta] PHP Fatal error:  [] operator not supported for strings in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 38
+[14-Sep-2017 07:22:24 Asia/Jakarta] PHP Fatal error:  Unsupported operand types in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 125
+[14-Sep-2017 07:38:04 Asia/Jakarta] PHP Fatal error:  Call to a member function loadSql() on null in /home/solusist/public_html/adsm/application/helpers/adsm_helper.php on line 9
+[16-Sep-2017 07:53:31 Asia/Jakarta] PHP Fatal error:  Call to undefined function potong_teks() in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 120
+[20-Sep-2017 19:58:55 Asia/Jakarta] PHP Fatal error:  Cannot use isset() on the result of a function call (you can use "null !== func()" instead) in /home/solusist/public_html/adsm/application/controllers/siswa/S_historisijin.php on line 26
+[28-Sep-2017 09:24:53 Asia/Jakarta] PHP Fatal error:  Call to undefined function blth_indo() in /home/solusist/public_html/adsm/application/libraries/Ipost.php on line 17
+[28-Sep-2017 10:04:11 Asia/Jakarta] PHP Fatal error:  Cannot access empty property in /home/solusist/public_html/adsm/application/libraries/Crud.php on line 121
+[28-Sep-2017 16:47:44 Asia/Jakarta] PHP Fatal error:  Class 'Base' not found in /home/solusist/public_html/adsm/application/controllers/siswa/S_pengajuan.php on line 80
+[28-Sep-2017 16:48:03 Asia/Jakarta] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[28-Sep-2017 16:52:58 Asia/Jakarta] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[28-Sep-2017 16:55:22 Asia/Jakarta] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[28-Sep-2017 16:55:59 Asia/Jakarta] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[28-Sep-2017 16:57:57 Asia/Jakarta] PHP Fatal error:  Class 'CI_Sesi' not found in /home/solusist/public_html/adsm/system/core/Common.php on line 196
+[11-Oct-2017 06:14:41 Asia/Jakarta] PHP Fatal error:  Call to undefined function mres() in /home/solusist/public_html/adsm/application/controllers/E_tanyajawab.php on line 36
+[11-Oct-2017 06:27:56 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'endfor' (T_ENDFOR) in /home/solusist/public_html/adsm/application/views/tanyajawab/view.php on line 106
